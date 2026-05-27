@@ -1,0 +1,16 @@
+.update{
+    display: inline-flex;
+    flex-direction: column;
+    border: 3px solid;
+    padding: 10px;
+     background-color: blanchedalmond;
+    margin: 40px auto;
+}
+.update form{
+    display:flex;
+    flex-direction: column;
+    background-color: blanchedalmond;
+}
+.update input{
+    margin:10px;
+}
